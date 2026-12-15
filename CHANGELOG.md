@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- README only: install from the n8n nodes panel now that Clienzo is a verified node, and the compatibility note says the node was tested in a running n8n instance. No code changes.
+
 ## 0.1.1
 
 - First release on npm. Sets `publishConfig.access` to public, which npm needs to publish a new package with provenance. 0.1.0 was tagged but never published.

@@ -19,7 +19,9 @@ It contains:
 
 ## Installation
 
-In n8n, open **Settings**, then **Community nodes**, select **Install**, and enter `n8n-nodes-clienzo`.
+Clienzo is a verified community node. In the n8n nodes panel, search for **Clienzo** and install it from there.
+
+On a self-hosted instance you can also open **Settings**, then **Community nodes**, select **Install**, and enter `n8n-nodes-clienzo`.
 
 See the n8n [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) for other ways to install, such as with npm on a self-hosted instance.
 
@@ -133,7 +135,7 @@ Post: Create with Schedule set to **At a Date and Time** and Publish At set to, 
 
 ## Compatibility
 
-Built with `@n8n/node-cli` 1.5 for the n8n community node API version 1. Not yet tested inside a running n8n instance.
+Built with `@n8n/node-cli` 1.5 for the n8n community node API version 1. Tested in a running n8n instance for n8n's verification review: installed from npm, the credential test, the main operations, and the node as an AI Agent tool.
 
 ## Resources
 
