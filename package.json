@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-clienzo",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "n8n nodes for Clienzo: schedule and publish social posts, upload media, answer comments and react to post events.",
   "license": "MIT",
   "homepage": "https://clienzo.co/docs",

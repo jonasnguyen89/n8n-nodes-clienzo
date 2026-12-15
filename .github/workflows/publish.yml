@@ -81,6 +81,11 @@ jobs:
           node-version: 'lts/*'
           cache: 'npm'
 
+      - name: Update npm
+        # Trusted Publishing (OIDC) needs npm 11.5.1 or later; the npm bundled with Node may be older,
+        # and then npm asks for a token (ENEEDAUTH), as the 0.1.2 run did after NPM_TOKEN was removed.
+        run: npm install -g npm@latest
+
       - name: Install dependencies
         run: 'npm ci'
 

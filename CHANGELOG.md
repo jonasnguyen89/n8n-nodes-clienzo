@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Same content as 0.1.2, which was tagged but never published: the publish job now updates npm so Trusted Publishing works without an npm token.
+
 ## 0.1.2
 
 - README only: install from the n8n nodes panel now that Clienzo is a verified node, and the compatibility note says the node was tested in a running n8n instance. No code changes.
